@@ -1,22 +1,22 @@
 {
   "phase": "monitoring",
-  "last_check_date": "2026-11-20",
-  "last_price": 3.429,
+  "last_check_date": "2026-11-23",
+  "last_price": 3.394,
   "signals": {
     "volume_shrink": true,
     "macd_turning": false,
-    "price_stabilize": true,
+    "price_stabilize": false,
     "dividend_yield_high": false,
     "price_in_zone": false
   },
-  "signals_met_count": 2,
-  "early_warning_sent": true,
-  "early_warning_date": "2026-11-17",
+  "signals_met_count": 1,
+  "early_warning_sent": false,
+  "early_warning_date": "",
   "buy_emails_sent": 0,
   "buy_signal_date": "",
   "buy_signal_confirmed": false,
-  "last_alert_signature": "volume_shrink:1,macd_turning:0,price_stabilize:1,dividend_yield_high:0,price_in_zone:0,stop:0",
+  "last_alert_signature": "volume_shrink:1,macd_turning:0,price_stabilize:0,dividend_yield_high:0,price_in_zone:0,stop:0",
   "last_error_alert_date": "",
   "alert_pending": false,
-  "notes": "最近检查: 2026-11-20, 价格: 3.429, 信号: 2/5"
+  "notes": "最近检查: 2026-11-23, 价格: 3.394, 信号: 1/5"
 }
