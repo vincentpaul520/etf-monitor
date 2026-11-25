@@ -1,7 +1,7 @@
 {
   "phase": "monitoring",
-  "last_check_date": "2026-11-23",
-  "last_price": 3.394,
+  "last_check_date": "2026-11-25",
+  "last_price": 3.367,
   "signals": {
     "volume_shrink": true,
     "macd_turning": false,
@@ -18,5 +18,5 @@
   "last_alert_signature": "volume_shrink:1,macd_turning:0,price_stabilize:0,dividend_yield_high:0,price_in_zone:0,stop:0",
   "last_error_alert_date": "2026-11-25",
   "alert_pending": false,
-  "notes": "行情拉取失败: 2026-11-25 03:03 RemoteDisconnected: Remote end closed connection without response"
+  "notes": "最近检查: 2026-11-25, 价格: 3.367, 信号: 1/5"
 }
