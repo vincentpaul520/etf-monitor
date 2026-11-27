@@ -16,7 +16,7 @@
   "buy_signal_date": "",
   "buy_signal_confirmed": false,
   "last_alert_signature": "volume_shrink:1,macd_turning:0,price_stabilize:0,dividend_yield_high:0,price_in_zone:0,stop:0",
-  "last_error_alert_date": "2026-11-27",
+  "last_error_alert_date": "2026-11-28",
   "alert_pending": false,
-  "notes": "行情拉取失败: 2026-11-27 01:52 RemoteDisconnected: Remote end closed connection without response"
+  "notes": "行情拉取失败: 2026-11-28 01:38 RemoteDisconnected: Remote end closed connection without response"
 }
