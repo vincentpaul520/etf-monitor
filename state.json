@@ -1,7 +1,7 @@
 {
   "phase": "monitoring",
-  "last_check_date": "2026-12-09",
-  "last_price": 3.423,
+  "last_check_date": "2026-12-10",
+  "last_price": 3.422,
   "signals": {
     "volume_shrink": false,
     "macd_turning": false,
@@ -18,5 +18,5 @@
   "last_alert_signature": "volume_shrink:0,macd_turning:0,price_stabilize:1,dividend_yield_high:0,price_in_zone:0,stop:0",
   "last_error_alert_date": "2026-12-02",
   "alert_pending": false,
-  "notes": "最近检查: 2026-12-09, 价格: 3.423, 信号: 1/5"
+  "notes": "最近检查: 2026-12-10, 价格: 3.422, 信号: 1/5"
 }
